@@ -38,13 +38,9 @@
      ===================================================== -->
 <section class="sec background">
   <div class="bg-row">
-    <!-- ▼ 사진이 준비되면 이 div 전체를
-         <img class="bg-photo" src="images/family.jpg" alt="가족의 돌봄 상황 사진"> 로 바꾸세요 -->
-    <div class="placeholder photo-placeholder">
-      <span class="ph-plus">+</span>
-      <p class="ph-label">가족의 돌봄 상황 사진</p>
-      <p class="ph-hint">산책 · 밥 주기 · 담당자 정하는 가위바위보 장면 등</p>
-    </div>
+    <!-- 가족의 돌봄 상황 사진 (다른 사진으로 바꾸려면 src만 바꾸면 돼요) -->
+    <img class="bg-photo" src="images/family.webp" width="1032" height="772"
+         alt="가위바위보로 돌봄 담당자를 정하는 손">
 
     <div class="bg-text">
       <h2 class="sec-title">Background</h2>
@@ -380,14 +376,15 @@
 <section class="sec real">
   <h2 class="sec-title">In Real Life</h2>
 
-  <!-- ▼ 영상이 준비되면 이 div 전체를 아래처럼 바꾸세요
-       <video class="real-video" src="images/real.mp4" controls playsinline></video>
-       (유튜브라면 <iframe class="real-video" src="https://www.youtube.com/embed/영상ID" allowfullscreen></iframe>) -->
-  <div class="placeholder video-placeholder">
-    <img src="images/play.webp" width="120" height="120" alt="">
-    <p class="vp-label">실사용 영상 삽입</p>
-    <p class="vp-hint">16 : 9 · 가족이 앱을 사용하고 지니를 돌보는 장면</p>
-  </div>
+  <!-- 실사용 영상 (유튜브)
+       다른 영상으로 바꾸려면 embed/ 뒤의 영상 ID(bfS0JbbKZGg)만 바꾸면 돼요.
+       재생 버튼을 누르면 소리와 함께 재생돼요. -->
+  <iframe class="real-video"
+          src="https://www.youtube.com/embed/bfS0JbbKZGg?rel=0&playsinline=1"
+          title="최서진 돌보기 실사용 영상"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
 </section>
 
 </body>
