@@ -1,169 +1,394 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <!-- 모바일에서 확대/축소 없이 화면 폭에 딱 맞게 -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-  <meta name="theme-color" content="#fff7e2" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <title>최서진 돌보기</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>최서진 돌보기 — 프로젝트 소개</title>
 
-  <!-- 글꼴: 제목은 Black Han Sans, 본문은 Pretendard -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <!-- 폰트: 구글 폰트(Fredoka · Jua · DotGothic16 · Gothic A1) + Pretendard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Fredoka:wght@700&family=Gothic+A1:wght@500;700&family=Jua&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ============ 연결 상태 띠 (끊겼을 때만 보임) ============ -->
-  <div id="net-banner" class="net-banner" hidden></div>
+<!-- =====================================================
+     01 PROJECT OVERVIEW — 표지
+     ===================================================== -->
+<section class="sec overview">
+  <p class="top-bar">Home-Cooked App / Interactive Design / 2026</p>
 
-  <!-- ============ 화면 1. 처음 설정 (방 코드 + 나는 누구?) ============ -->
-  <section id="screen-setup" class="screen" hidden>
-    <h1 class="app-title">최서진 돌보기</h1>
-    <div class="setup-card">
-      <p class="setup-step">1. 방 코드</p>
-      <p class="setup-help">서영과 서인이 <b>똑같은 코드</b>를 넣어야 같은 방에 들어가요.</p>
-      <div class="room-row">
-        <input id="room-input" class="text-input" maxlength="12" autocomplete="off"
-               autocapitalize="characters" placeholder="예: SEOJIN7" />
-        <button id="room-random" class="btn btn-ghost" type="button">랜덤</button>
+  <div class="hero">
+    <div class="hero-text">
+      <p class="hero-label">Project Overview</p>
+      <h1 class="hero-title">최서진 <br>돌보기</h1>
+      <hr class="hero-line">
+    </div>
+    <img class="hero-visual" src="images/cover.webp" width="792" height="940"
+         alt="지니패드 메인 화면과 팝 버튼, 도트 지니">
+  </div>
+</section>
+
+
+<!-- =====================================================
+     02 BACKGROUND — 배경
+     ===================================================== -->
+<section class="sec background">
+  <div class="bg-row">
+    <!-- ▼ 사진이 준비되면 이 div 전체를
+         <img class="bg-photo" src="images/family.jpg" alt="가족의 돌봄 상황 사진"> 로 바꾸세요 -->
+    <div class="placeholder photo-placeholder">
+      <span class="ph-plus">+</span>
+      <p class="ph-label">가족의 돌봄 상황 사진</p>
+      <p class="ph-hint">산책 · 밥 주기 · 담당자 정하는 가위바위보 장면 등</p>
+    </div>
+
+    <div class="bg-text">
+      <h2 class="sec-title">Background</h2>
+      <p class="bg-body tight">우리 가족은 반려견 지니를 함께 돌보고 있다. 그러나 누가 산책을 시켰는지, 밥을 주었는지 매번 확인해야 하고, 번거로운 돌봄은 서로에게 미루곤 한다.</p>
+      <p class="bg-body">특히 나와 동생은 돌봄 담당자를 정하기 위해 자주 가위바위보를 하는데, 유독 나의 승률이 낮다는 개인적인 불만에서 프로젝트를 시작하게 되었다.</p>
+      <p class="statement">반복되는 돌봄과 <br>사소한 갈등을 하나의 <br>놀이로 전환하고자 했다.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     03 TARGET & CONCEPT
+     ===================================================== -->
+<section class="sec target">
+  <h2 class="sec-title">Target &amp; Concept</h2>
+
+  <div class="tc-cols">
+    <div class="tc-target">
+      <span class="tag yellow">TARGET</span>
+      <p class="tc-big">반려견 지니를 함께 돌보는 <br>우리 가족.</p>
+      <p class="tc-sub">특히 돌봄을 서로에게 자주 미루는 나와 동생.</p>
+    </div>
+    <div class="tc-concept">
+      <span class="tag mint">CONCEPT</span>
+      <p class="tc-concept-text">반려견의 돌봄 현황을 가족 구성원이 <br>함께 공유하고, 서로 미루는 돌봄의 <br>담당자를 미니게임을 통해 결정하는 <br>웹앱이다.</p>
+    </div>
+  </div>
+
+  <img class="full-img" src="images/family-keys.webp" width="1200" height="312"
+       alt="가족 키 — 큰누나 · 작은누나 · 엄마 · 아빠 · 대결 키와 도트 지니">
+</section>
+
+
+<!-- =====================================================
+     04 MAIN FEATURES — 주요 기능
+     ===================================================== -->
+<section class="sec features">
+  <h2 class="sec-title">Main Features</h2>
+
+  <!-- 기능 01 -->
+  <div class="feat-01">
+    <img src="images/f01.webp" width="768" height="760"
+         alt="메인 화면과 '이미 해줬어' 화면">
+    <div class="feat-text" style="--w:360px">
+      <p class="feat-num pink">01</p>
+      <h3 class="feat-en">Shared Checklist</h3>
+      <p class="feat-ko">공유 체크리스트</p>
+      <p class="feat-body">산책, 식사, 양치 등 반복적으로 이루어지는 돌봄의 완료 여부를 기록하고 가족 구성원끼리 공유한다.</p>
+    </div>
+  </div>
+
+  <!-- 기능 02 (청록색 카드) -->
+  <div class="feat-02">
+    <div class="feat-text on-dark" style="--w:520px">
+      <p class="feat-num yellow">02</p>
+      <h3 class="feat-en">Duel</h3>
+      <p class="feat-ko">결투</p>
+      <p class="feat-body">서로 미루고 싶은 돌봄이 발생했을 때, 다양한 미니게임을 통해 담당자를 결정한다.</p>
+    </div>
+    <div class="duel-screens">
+      <!-- shot: 그림자가 화면 밖으로 삐져나와 있어서 틀(div) 안에 살짝 크게 배치 -->
+      <div class="shot shot-duel"><img src="images/f02-s1.webp" alt="참가자 고르기 화면"></div>
+      <div class="shot shot-duel"><img src="images/f02-s2.webp" alt="룰렛 화면"></div>
+      <div class="shot shot-duel"><img src="images/f02-s3.webp" alt="미니게임 거품내기 화면"></div>
+      <div class="shot shot-duel"><img src="images/f02-s4.webp" alt="결과 화면 — 오늘은 너야!"></div>
+    </div>
+  </div>
+
+  <!-- 기능 03 + 04 -->
+  <div class="feat-34">
+    <div class="feat-nudge">
+      <img src="images/f03-nudge.webp" width="480" height="560"
+           alt="재촉하기 — 보내는 폰과 받는 폰">
+      <div class="feat-text" style="--w:480px">
+        <p class="feat-num pink">03</p>
+        <h3 class="feat-en">Nudge</h3>
+        <p class="feat-ko">재촉하기</p>
+        <p class="feat-body">아직 안 한 돌봄이 있을 때 지니를 누르면, 지니가 말풍선으로 재촉한다. 재촉은 나를 뺀 가족 모두의 폰에 전달된다.</p>
       </div>
-      <button id="room-join" class="btn btn-main" type="button">방 들어가기</button>
     </div>
-
-    <div id="setup-role" class="setup-card" hidden>
-      <p class="setup-step">2. 나는 누구?</p>
-      <p class="setup-help">이 폰을 쓰는 사람을 골라 주세요. 다음부터는 자동으로 들어가요.</p>
-      <div class="role-row">
-        <button class="role-btn" data-role="seoyoung" type="button"></button>
-        <button class="role-btn" data-role="seoin" type="button"></button>
-      </div>
-      <p id="role-note" class="setup-note"></p>
-    </div>
-
-    <p id="setup-status" class="setup-status"></p>
-    <button id="setup-practice" class="btn btn-link" type="button">연결 없이 거품내기 연습하기</button>
-    <button id="setup-practice-jini" class="btn btn-link" type="button">연결 없이 지니 잡기 연습하기</button>
-    <button id="setup-practice-call" class="btn btn-link" type="button">연결 없이 지니 부르기 연습하기</button>
-    <button id="setup-practice-walk" class="btn btn-link" type="button">연결 없이 서진이 산책시키기 연습하기</button>
-  </section>
-
-  <!-- ============ 화면 2. 메인 (Figma: 시작화면 / 터치시) ============ -->
-  <section id="screen-main" class="screen" hidden>
-    <h1 class="app-title">최서진 돌보기</h1>
-
-    <!-- 주간 달력 -->
-    <div id="week" class="week"></div>
-
-    <!-- 사용자 영역: 이번 주에 더 많이 한 사람의 발바닥이 더 커져요 -->
-    <div id="players" class="players"></div>
-
-    <!-- 해야 할 일 -->
-    <div id="task-list" class="task-list"></div>
-
-    <!-- 할 일 추가 (+) -->
-    <button id="add-task" class="add-bar" type="button" aria-label="할 일 추가"><span>+</span></button>
-
-    <!-- 완료한 일 -->
-    <p id="done-label" class="done-label" hidden>다 했어요</p>
-    <div id="done-list" class="task-list done-list"></div>
-
-    <div class="bottom-space"></div>
-
-    <!-- 아래 고정 띠: 방 코드 / 누가 접속해 있는지 -->
-    <button id="room-bar" class="room-bar" type="button"></button>
-  </section>
-
-  <!-- ============ 화면 3. 결투 ============ -->
-  <section id="screen-duel" class="screen screen-duel" hidden>
-
-    <!-- 3-1 룰렛 -->
-    <div id="duel-roulette" class="duel-panel" hidden>
-      <p class="duel-task" data-fill="task"></p>
-      <h2 class="duel-heading">오늘의 대결은…</h2>
-      <div class="roulette-window"><div id="roulette-card" class="roulette-card"></div></div>
-    </div>
-
-    <!-- 3-2 게임 안내 + 준비 -->
-    <div id="duel-intro" class="duel-panel" hidden>
-      <p class="duel-task" data-fill="task"></p>
-      <div id="intro-icon" class="intro-icon"></div>
-      <h2 id="intro-name" class="duel-heading"></h2>
-      <div class="intro-box">
-        <p><b>조작</b> <span id="intro-how"></span></p>
-        <p><b>승리</b> <span id="intro-win"></span></p>
-        <p class="intro-lose">진 사람이 <span data-fill="task"></span> 담당!</p>
-      </div>
-      <div id="intro-vs" class="vs-row"></div>
-      <p id="intro-sensor" class="sensor-note"></p>
-      <button id="intro-ready" class="btn btn-main" type="button">준비 완료</button>
-      <button id="intro-cancel" class="btn btn-link" type="button">결투 취소</button>
-    </div>
-
-    <!-- 3-3 카운트다운 -->
-    <div id="duel-countdown" class="duel-panel" hidden>
-      <p class="countdown-num" id="countdown-num">3</p>
-      <p class="countdown-sub">폰을 꽉 쥐세요!</p>
-    </div>
-
-    <!-- 3-4 게임 (p5 캔버스가 이 안에 들어가요) -->
-    <div id="duel-play" class="duel-panel duel-play" hidden>
-      <div id="game-stage" class="game-stage"></div>
-      <div class="game-hud">
-        <h2 id="hud-title" class="hud-title">거품내기</h2>
-        <p id="hud-sub" class="hud-sub">핸드폰을 흔드세요</p>
-        <p id="hud-timer" class="hud-timer">20</p>
-        <div id="hud-scores" class="hud-scores"></div>
-        <p id="hud-mode" class="hud-mode" hidden></p>
-      </div>
-      <!-- 새로고침 후 iPhone 센서를 다시 켜야 할 때 -->
-      <button id="sensor-resume" class="sensor-resume" type="button" hidden>
-        화면을 눌러 센서 다시 켜기
-      </button>
-      <div id="judging" class="judging" hidden>
-        <p>거품 세는 중…</p>
+    <div class="feat-memo">
+      <img src="images/f04-memo.webp" width="680" height="560"
+           alt="LCD 화면 확대 — 메모">
+      <div class="feat-text" style="--w:480px">
+        <p class="feat-num pink">04</p>
+        <h3 class="feat-en">Memo</h3>
+        <p class="feat-ko">메모</p>
+        <p class="feat-body">돌봄 과정에서 발생한 특이사항이나 가족에게 전달하고 싶은 내용을 짧게 기록하고 공유한다.</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <!-- 3-5 결과 -->
-    <div id="duel-result" class="duel-panel" hidden>
-      <p id="result-kicker" class="result-kicker">오늘의 희생양은…</p>
-      <div id="result-paw" class="result-paw"></div>
-      <h2 id="result-name" class="result-name"></h2>
-      <p id="result-line" class="result-line"></p>
-      <div id="result-scores" class="result-scores"></div>
-      <button id="result-ok" class="btn btn-main" type="button">확인</button>
-      <button id="result-again" class="btn btn-ghost" type="button" hidden>다시 한 판</button>
+
+<!-- =====================================================
+     05 MINI GAMES — 미니게임 4종
+     ===================================================== -->
+<section class="sec games">
+  <div class="games-head">
+    <h2 class="sec-title">Mini Games</h2>
+    <p class="games-desc">결투에서 룰렛으로 뽑히는 미니게임 4종. 게임마다 폰의 움직임 센서, 카메라, 마이크를 각각 다른 방식으로 쓴다.</p>
+  </div>
+
+  <!-- 게임 01 (그림 왼쪽) -->
+  <div class="game">
+    <img class="game-img" src="images/game-01.webp" width="736" height="571" alt="거품내기 플레이 · 안내 화면">
+    <div class="game-text">
+      <p class="game-no">GAME 01</p>
+      <h3 class="game-title">거품내기</h3>
+      <span class="tag sky">MOTION SENSOR</span>
+      <dl class="game-info">
+        <dt>조작</dt><dd>폰을 꽉 쥐고 마구 흔듭니다</dd>
+        <dt>승리</dt><dd>제한 시간 동안 거품을 더 많이 만든 사람이 승리</dd>
+      </dl>
     </div>
-  </section>
+  </div>
 
-  <!-- ============ 아래에서 올라오는 시트 (할 일 추가 / 방 설정) ============ -->
-  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
-  <div id="sheet" class="sheet" hidden></div>
+  <!-- 게임 02 (그림 오른쪽 → .reverse) -->
+  <div class="game reverse">
+    <img class="game-img" src="images/game-02.webp" width="736" height="571" alt="지니 잡기 플레이 · 안내 화면">
+    <div class="game-text">
+      <p class="game-no">GAME 02</p>
+      <h3 class="game-title">지니 잡기</h3>
+      <span class="tag mint">CAMERA · BODY POSE</span>
+      <dl class="game-info">
+        <dt>조작</dt><dd>폰에서 한걸음 정도 떨어진뒤 <br>지니 위에서 손을 모읍니다</dd>
+        <dt>승리</dt><dd>지니를 더 많이 잡은 사람이 승리</dd>
+      </dl>
+    </div>
+  </div>
 
-  <!-- ============ 잠깐 뜨는 알림 ============ -->
-  <div id="toast" class="toast" hidden></div>
+  <!-- 게임 03 -->
+  <div class="game">
+    <img class="game-img" src="images/game-03.webp" width="736" height="571" alt="지니 부르기 플레이 · 안내 화면">
+    <div class="game-text">
+      <p class="game-no">GAME 03</p>
+      <h3 class="game-title">지니 부르기</h3>
+      <span class="tag pink">MICROPHONE · PITCH</span>
+      <dl class="game-info">
+        <dt>조작</dt><dd>막대의 초록 칸에 맞춰 "아이구 예뻐 우리 서진이~"를 한 글자씩 노래해요</dd>
+        <dt>승리</dt><dd>음을 더 정확하게 맞춘 사람이 승리</dd>
+      </dl>
+    </div>
+  </div>
 
-  <!-- 라이브러리: p5.js(그림/애니메이션) → p5.party(멀티플레이) 순서로 불러와요 -->
-  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/p5.party@0.16.0/dist/p5.party.js"></script>
+  <!-- 게임 04 -->
+  <div class="game reverse">
+    <img class="game-img" src="images/game-04.webp" width="736" height="571" alt="서진이 산책시키기 플레이 · 안내 화면">
+    <div class="game-text">
+      <p class="game-no">GAME 04</p>
+      <h3 class="game-title">서진이 산책시키기</h3>
+      <span class="tag lime">CAMERA · BODY LEAN</span>
+      <dl class="game-info">
+        <dt>조작</dt><dd>폰을 세워 두고 한 걸음 뒤로 <br>몸을 좌우로 기울여 지니가 똥,쓰레기,치킨,덤불등 장애물을 피하게 해요</dd>
+        <dt>승리</dt><dd>제한 시간 동안 더 멀리 걸은 사람이 승리</dd>
+      </dl>
+    </div>
+  </div>
+</section>
 
-  <!-- 우리 코드: 순서가 중요해요 (위에 있는 파일을 아래 파일이 사용) -->
-  <script src="js/config.js"></script>
-  <script src="js/icons.js"></script>
-  <script src="js/storage.js"></script>
-  <script src="js/sensors.js"></script>
-  <script src="js/camera.js"></script>   <!-- 카메라 + ml5 (ml5는 지니 잡기 때만 불러와요) -->
-  <script src="js/mic.js"></script>      <!-- 마이크 + 음 높이 계산 (지니 부르기) -->
-  <script src="js/games/registry.js"></script>
-  <script src="js/games/bubble.js"></script>
-  <script src="js/games/jini.js"></script>
-  <script src="js/games/call.js"></script>
-  <script src="js/games/walk.js"></script>
-  <script src="js/network.js"></script>
-  <script src="js/app.js"></script>
+
+<!-- =====================================================
+     06 USER FLOW — 사용 흐름
+     ===================================================== -->
+<section class="sec flow">
+  <h2 class="sec-title">User Flow</h2>
+
+  <!-- 기본 흐름: 화면 4개 + 화살표 -->
+  <ol class="flow-row">
+    <li class="step">
+      <div class="shot shot-app"><img src="images/flow-1.webp" alt="메인 — 지니패드"></div>
+      <p class="step-no">STEP 1</p>
+      <p class="step-label">돌봄 현황 확인</p>
+    </li>
+    <li class="arrow" aria-hidden="true"><svg viewBox="0 0 44 24"><path d="M3 12h38M33 4l8 8-8 8"/></svg></li>
+    <li class="step">
+      <div class="shot shot-app"><img src="images/flow-2.webp" alt="누가 해줬어? 화면"></div>
+      <p class="step-no">STEP 2</p>
+      <p class="step-label">직접 돌봄 수행</p>
+    </li>
+    <li class="arrow" aria-hidden="true"><svg viewBox="0 0 44 24"><path d="M3 12h38M33 4l8 8-8 8"/></svg></li>
+    <li class="step">
+      <div class="shot shot-app"><img src="images/flow-3.webp" alt="이미 해줬어 화면"></div>
+      <p class="step-no">STEP 3</p>
+      <p class="step-label">체크리스트 업데이트</p>
+    </li>
+    <li class="arrow" aria-hidden="true"><svg viewBox="0 0 44 24"><path d="M3 12h38M33 4l8 8-8 8"/></svg></li>
+    <li class="step">
+      <div class="shot shot-app"><img src="images/flow-4.webp" alt="기록 — 달력 화면"></div>
+      <p class="step-no">STEP 4</p>
+      <p class="step-label">가족 간 기록 공유</p>
+    </li>
+  </ol>
+
+  <!-- 선택 흐름: 결투 -->
+  <div class="branch">
+    <span class="arrow branch-arrow" aria-hidden="true"><svg viewBox="0 0 44 24"><path d="M3 12h38M33 4l8 8-8 8"/></svg></span>
+    <div class="optional">
+      <div class="branch-text">
+        <span class="tag purple">OPTIONAL</span>
+        <p class="branch-title">결투를 통한 <br>담당자 결정</p>
+        <p class="branch-body">서로 미루고 싶은 돌봄이 생겼을 때, 필요에 따라 선택적으로 사용하는 기능.</p>
+      </div>
+      <figure class="mini">
+        <div class="shot shot-mini"><img src="images/duel-1.webp" alt="대결 참가자 화면"></div>
+        <figcaption>참가자</figcaption>
+      </figure>
+      <span class="arrow dashed" aria-hidden="true"><svg viewBox="0 0 32 24"><path class="d" d="M1 12h27"/><path d="M20 4l8 8-8 8"/></svg></span>
+      <figure class="mini">
+        <div class="shot shot-mini"><img src="images/duel-2.webp" alt="룰렛 화면"></div>
+        <figcaption>미니게임</figcaption>
+      </figure>
+      <span class="arrow dashed" aria-hidden="true"><svg viewBox="0 0 32 24"><path class="d" d="M1 12h27"/><path d="M20 4l8 8-8 8"/></svg></span>
+      <figure class="mini">
+        <div class="shot shot-mini"><img src="images/duel-3.webp" alt="결과 화면"></div>
+        <figcaption>결과</figcaption>
+      </figure>
+      <div class="return">
+        <span class="arrow dashed" aria-hidden="true"><svg viewBox="0 0 40 24"><path class="d" d="M1 12h35"/><path d="M28 4l8 8-8 8"/></svg></span>
+        <p>STEP 3로</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     07 DESIGN DEVELOPMENT — 디자인 발전 과정
+     ===================================================== -->
+<section class="sec dev">
+  <div class="title-block">
+    <h2 class="sec-title">Design Development</h2>
+    <p class="sec-sub">Feedback → Development</p>
+  </div>
+
+  <div class="dev-item">
+    <h3 class="item-title"><span class="num">01</span>정보의 위계 및 UI 개선</h3>
+    <div class="dev-body">
+      <img src="images/dev-01.webp" width="764" height="782" alt="초기 디자인과 1차 리디자인 비교">
+      <div class="dev-text">
+        <div class="fd-block">
+          <span class="tag yellow">FEEDBACK</span>
+          <p>한 화면에 너무 많은 정보가 노출되어 핵심 기능이 직관적으로 드러나지 않는다. UI의 시각적 완성도를 높일 필요가 있다.</p>
+        </div>
+        <div class="fd-block">
+          <span class="tag mint">DEVELOPMENT</span>
+          <p>정보의 중요도에 따라 시각적 위계를 재설정하고, 반복되거나 불필요한 요소를 정리했다. 주요 기능을 중심으로 레이아웃을 재구성했다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dev-item">
+    <h3 class="item-title"><span class="num">02</span>게임성 강화</h3>
+    <div class="dev-body reverse">
+      <img src="images/dev-02.webp" width="764" height="782" alt="1차 리디자인과 최종 팝 토이 지니패드 비교">
+      <div class="dev-text">
+        <div class="fd-block">
+          <span class="tag yellow">FEEDBACK</span>
+          <p>게임이라는 컨셉에 비해 전체적인 인터페이스에서 놀이의 경험이 충분히 느껴지지 않는다.</p>
+        </div>
+        <div class="fd-block">
+          <span class="tag mint">DEVELOPMENT</span>
+          <p>물리적인 버튼이 달린 장난감을 모티프로 인터페이스를 재설계했다. 입체적인 버튼과 캐릭터 인터랙션을 활용하여 미니게임뿐만 아니라 앱을 조작하는 과정 자체에서도 놀이의 감각이 느껴지도록 했다.</p>
+        </div>
+      </div>
+    </div>
+    <img class="full-img" src="images/toy.webp" width="1200" height="212" alt="TOY PARTS — 팝 버튼과 가족 키">
+  </div>
+</section>
+
+
+<!-- =====================================================
+     08 USER FEEDBACK — 가족 피드백
+     ===================================================== -->
+<section class="sec feedback">
+  <div class="title-block">
+    <h2 class="sec-title">User Feedback</h2>
+    <p class="sec-sub">가족의 피드백과 수정사항</p>
+  </div>
+
+  <div class="fb-item">
+    <div class="fb-text">
+      <h3 class="item-title small"><span class="num">01</span>지니의 존재감 강화</h3>
+      <div class="fb-quote">
+        <span class="tag yellow">FEEDBACK</span>
+        <blockquote>귀여움이 부족하다. <br>지니가 메인 화면에도 <br>있으면 좋겠다.</blockquote>
+      </div>
+      <div class="fd-block">
+        <span class="tag mint">DEVELOPMENT</span>
+        <p>메인 화면에 지니 캐릭터를 배치하여 시각적인 친밀감을 높이고, 반려견이 중심이 되는 앱의 정체성을 강화했다.</p>
+      </div>
+    </div>
+    <img src="images/fb-01.webp" width="540" height="720" alt="메인 화면 LCD 속 지니 확대">
+  </div>
+
+  <div class="fb-item reverse">
+    <div class="fb-text">
+      <h3 class="item-title small"><span class="num">02</span>메모 기능 추가</h3>
+      <div class="fb-quote">
+        <span class="tag yellow">FEEDBACK</span>
+        <blockquote>짧은 메모를 추가할 수 있는 <br>기능이 필요하다.</blockquote>
+      </div>
+      <div class="fd-block">
+        <span class="tag mint">DEVELOPMENT</span>
+        <p>체크리스트만으로는 전달하기 어려운 돌봄 관련 특이사항이나 가족에게 남기고 싶은 내용을 공유할 수 있도록 메모 기능을 추가했다.</p>
+      </div>
+    </div>
+    <img src="images/fb-02.webp" width="540" height="520" alt="LCD 메모 확대">
+  </div>
+
+  <div class="fb-item">
+    <div class="fb-text">
+      <h3 class="item-title small"><span class="num">03</span>재촉하기 기능 마련</h3>
+      <div class="fb-quote">
+        <span class="tag yellow">FEEDBACK</span>
+        <blockquote>빨리빨리하라고 <br>재촉좀하게 해줘</blockquote>
+      </div>
+      <div class="fd-block">
+        <span class="tag mint">DEVELOPMENT</span>
+        <p>돌봄을 미루는 가족을 기다리기만 하는 대신, 앱 안에서 직접 재촉할 수 있게 했다. 메인 화면의 지니를 누르면 아직 하지 않은 돌봄을 지니의 말투로 재촉하고, 그 말풍선이 나를 뺀 가족 모두의 폰에 뜬다.</p>
+      </div>
+    </div>
+    <img src="images/fb-03.webp" width="540" height="526" alt="재촉하기 — 보내는 폰과 받는 폰">
+  </div>
+</section>
+
+
+<!-- =====================================================
+     09 IN REAL LIFE — 실사용 영상
+     ===================================================== -->
+<section class="sec real">
+  <h2 class="sec-title">In Real Life</h2>
+
+  <!-- ▼ 영상이 준비되면 이 div 전체를 아래처럼 바꾸세요
+       <video class="real-video" src="images/real.mp4" controls playsinline></video>
+       (유튜브라면 <iframe class="real-video" src="https://www.youtube.com/embed/영상ID" allowfullscreen></iframe>) -->
+  <div class="placeholder video-placeholder">
+    <img src="images/play.webp" width="120" height="120" alt="">
+    <p class="vp-label">실사용 영상 삽입</p>
+    <p class="vp-hint">16 : 9 · 가족이 앱을 사용하고 지니를 돌보는 장면</p>
+  </div>
+</section>
+
 </body>
 </html>
